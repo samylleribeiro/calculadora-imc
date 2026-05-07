@@ -25,3 +25,21 @@ button {  margin: 5px;  padding: 10px 15px;  border: none;  border-radius: 8px; 
     width: 90%;
   }
 }
+/* O fundo da barra (cinza) */
+#barra {
+    width: 300px;         /* Ajuste para a largura dos seus inputs */
+    height: 20px;
+    background-color: #a9a9a9; 
+    margin: 20px auto;    /* Centraliza */
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;     /* Mantém o marcador dentro das bordas arredondadas */
+}
+
+/* A parte que vai preencher (o indicador) */
+#marcador {
+    width: 0%;            /* Começa vazia */
+    height: 100%;
+    background-color: #27ae60; /* Verde inicial */
+    transition: width 0.5s ease-in-out, background-color 0.5s; /* Animação suave */
+}
